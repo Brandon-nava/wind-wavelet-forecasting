@@ -1,0 +1,14 @@
+optuna>=3.6.0
+xgboost>=2.0.0
+tensorflow>=2.15.0
+scikit-learn>=1.4.0
+pywavelets>=1.5.0
+pandas>=2.0.0
+numpy>=1.24.0
+statsmodels>=0.14.0
+scipy>=1.11.0
+networkx>=3.0
+matplotlib>=3.7.0
+
+# Optional GPU SVR acceleration via RAPIDS cuML (falls back to scikit-learn if absent):
+# pip install cudf-cu12 cuml-cu12 --extra-index-url=https://pypi.nvidia.com
